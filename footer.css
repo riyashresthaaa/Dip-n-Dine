@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=Poppins:wght@300;400;500&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: inter; 
+}
+
+footer{
+    width: 100%;
+    height: 79px;
+    background-color: #33393B;
+    display: flex;
+    justify-content:space-between;
+    flex-direction: row;
+    align-items: center;
+}
+
+/* terms nad conditions */
+.social{
+    width: 169px;
+    height: 50px;
+}
+
+/* logo part */
+.footer{
+    color: #fff;
+    font-size:22px ;
+    margin-left: 15px;
+}
+
+/* right element */
+footer ul li{
+    font-size: 20px;
+    padding: 4px 10px;
+    color: white;
+    text-decoration: none;                                                                  
+    list-style: none;
+    text-align: center;                            
+    text-transform: capitalize;     
+    font-weight: 500; 
+    top: 5px;
+}
+
+#reference-btn{
+    padding: 2px 20px;
+    border: none;
+    background-color: #33393B;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    font-weight: 500; 
+    transition: background-color 0.3s ease;
+  }
+
+@media only screen and (max-width: 1200px){
+    .footer{
+        font-size: 19px;
+    }
+    #reference-btn{
+        font-size: 19px;
+      }
+    
+    footer ul li {
+        font-size: 19px;
+      }
+}
+@media only screen and (max-width: 880px){
+    .footer{
+        font-size: 16px;
+    }
+    #reference-btn{
+        font-size: 16px;
+      }
+    
+    footer ul li {
+        font-size: 16px;
+      }
+}
+
+@media only screen and (max-width: 770px) {
+
+  footer {
+    flex-direction: column;
+    align-items: center;
+    height: 108px;
+  }
+
+  .footer{
+    font-size: 14px;
+    margin-top:10px;
+    justify-content: center;
+  }
+
+  .social {
+    width: 90px;
+    height: 30px;
+  }
+
+  footer ul {
+    text-align: center;
+    margin: 0px;
+  }
+
+  #reference-btn{
+    font-size: 14px;
+  }
+
+  footer ul li {
+    font-size: 14px;
+  }
+
+}

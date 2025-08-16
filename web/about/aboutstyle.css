@@ -1,0 +1,474 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=Poppins:wght@300;400;500&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* for  all */
+.main{
+  width: 100%;
+  height: auto;
+  width: 100%;
+  display: flex;
+  /* justify-content: space-between; */
+  margin-bottom: 40px;
+}
+
+/* left section part */
+
+.left{
+  width: 50%;
+  margin-left: 90px;
+  margin-top: 50px;
+}
+
+/* about us heading */
+
+.letter{
+  font-style: italic;
+  font-size: 42px;
+  color:#D0A674;
+}
+
+.under{
+  height: 8px;
+  outline: none;
+  border: none;
+  background-color: #D0A674;
+  margin-top: 0px;
+  width: 250px;
+}
+
+span{
+  font-size: 113px;
+}
+
+/* text for about us */
+.parag{
+  font-size: 26px;
+  margin-top: 40px;
+}
+
+.highlight{
+  color: #D0A674;
+  font-size: 26px;
+  font-weight: 800;
+}
+.para{
+  font-size: 26px;
+  margin-top: 0px;
+}
+
+.paragr{
+  font-size: 26px;
+  margin-top: 48px;
+}
+/* for a line at last */
+hr{
+  height: 5px;
+  outline: none;
+  border: none;
+  background-color: #D0A674;
+  margin-top: 115px;
+  width: 570px;
+}
+
+/* for right images part */
+
+.right{
+  width: 70%;
+  height: 100%;
+}
+.right .first{
+  margin-top: 40px !important;
+}
+.right .first, .second{
+  width: 80%;
+  height: 390px;
+  margin:20px 0 20px 60px;
+}
+
+@media  screen and (max-width: 1300px ) {
+  .left{
+    width: 45%;
+    margin-top: 40px;
+  }
+
+  .letter{
+    font-size: 39px;
+  }
+  span{
+    font-size: 110px;
+  }
+  .under{
+    width: 225px;
+  }
+  .parag{
+    font-size: 23px;
+    margin-top: 37px;
+  }
+  .para{
+    font-size: 23px;
+  }
+  .paragr{
+    font-size: 23px;
+  }
+  .highlight{
+    font-size: 23px;
+  }
+
+  hr{
+    margin-top: 102px;
+    width: 470px;
+  }
+  .right{
+    width: 60%;
+  }
+  .right .first, .second{
+    width: 80%;
+    height: 330px;
+    margin:20px 0 20px 40px;
+  }
+
+} 
+
+@media  screen and (max-width: 1130px ) {
+  .left{
+    width: 45%;
+    margin-left: 60px;
+    margin-top: 35px;
+  }
+  .letter{
+    font-size: 36px;
+  }
+  span{
+    font-size: 105px;
+  }
+  .under{
+    height: 6px;
+    width: 205px;
+  }
+  
+  .parag{
+    font-size: 22px;
+    margin-top: 34px;
+  }
+  .para{
+    font-size: 22px;
+  }
+  .paragr{
+    font-size: 22px;
+  }
+  .highlight{
+    font-size: 22px;
+  }
+
+  hr{
+    margin-top: 90px;
+    width: 445px;
+  }
+  .right{
+    width: 50%;
+    height: 100%;
+  }
+  .right .first, .second{
+    width: 85%;
+    height: 300px;
+    margin: 18px 0 20px 0px;
+  }
+} 
+
+@media  screen and (max-width: 1050px ) {
+  .left{
+    width: 50%;
+    margin-left: 50px;
+    margin-top: 35px;
+  }
+  .letter{
+    font-size: 34px;
+  }
+  span{
+    font-size: 100px;
+  }
+  .under{
+    height: 6px;
+    width: 200px;
+  }
+  
+  .parag{
+    font-size: 20px;
+    margin-top: 34px;
+  }
+  .para{
+    font-size: 20px;
+  }
+  .paragr{
+    font-size: 20px;
+  }
+  .highlight{
+    font-size: 20px;
+  }
+
+
+  hr{
+    margin-top: 85px;
+    width: 400px;
+  }
+  .right{
+    width: 45%;
+    height: 100%;
+  }
+  .right .first, .second{
+    width: 85%;
+    height: 290px;
+    margin: 18px 0 20px 0px;
+  }
+} 
+
+@media  screen and (max-width: 930px ) {
+  .left{
+    width: 53%;
+    margin-left: 40px;
+    margin-top: 20px;
+  }
+  .letter{
+    font-size: 32px;
+  }
+  span{
+    font-size: 95px;
+  }
+  .under{
+    height: 5px;
+    width: 185px;
+  }
+  
+  .parag{
+    font-size: 17px;
+    margin-top: 34px;
+  }
+  .para{
+    font-size: 17px;
+  }
+  .paragr{
+    font-size: 17px;
+  }
+  .highlight{
+    font-size: 17px;
+  }
+
+
+  hr{
+    margin-top: 65px;
+    width: 360px;
+  }
+  .right{
+    width: 47%;
+    height: 100%;
+  }
+  .right .first, .second{
+    width: 85%;
+    height: 250px;
+    margin: 18px 0 20px 0px;
+  }
+} 
+
+@media  screen and (max-width: 790px ) {
+  .left{
+    width: 53%;
+    margin-left: 30px;
+    margin-top: 20px;
+  }
+  .letter{
+    font-size: 26px;
+  }
+  span{
+    font-size: 75px;
+  }
+  .under{
+    height: 5px;
+    width: 150px;
+  }
+  .parag{
+    font-size: 16px;
+    margin-top: 34px;
+  }
+  .para{
+    font-size: 16px;
+  }
+  .paragr{
+    font-size: 16px;
+  }
+  .highlight{
+    font-size: 16px;
+  }
+
+  hr{
+    margin-top: 65px;
+    width: 320px;
+  }
+  .right{
+    width: 47%;
+    height: 100%;
+  }
+  .right .first, .second{
+    width: 85%;
+    height: 250px;
+    margin: 18px 0 20px 0px;
+  }
+} 
+
+@media  screen and (max-width: 700px ) {
+  .main{
+    flex-direction: column;
+    height: auto;
+  }
+  .left{
+    width: 100%;
+    margin: 20px 0px 0px 0px
+  }
+  .letter{
+    font-size: 40px;
+    margin-left: 190px;
+  }
+  span{
+    font-size: 110px;
+  }
+  .under{
+    height: 6px;
+    width: 220px;
+    margin-left: 190px;
+  }
+  
+  .parag{
+    font-size: 22px;
+    margin-top: 34px;
+    margin-left: 100px;
+  }
+  .para{
+    font-size: 22px;
+    margin-left: 100px;
+  }
+  .paragr{
+    font-size: 22px;
+    margin-left: 100px;
+  }
+  .highlight{
+    font-size: 22px;
+  }
+  hr{
+    margin-top: 40px;
+    width: 520px;
+    margin-left: 50px;
+  }
+  .right{
+    width: 100%;
+  }
+  .right .first, .second{
+    width: 75%;
+    height: 300px;
+    margin: 18px 0 20px 80px;
+  }
+} 
+
+@media  screen and (max-width: 570px ) {
+  .main{
+    flex-direction: column;
+  }
+  .left{
+    width: 100%;
+    margin-top: 20px;
+  }
+  .letter{
+    font-size: 38px;
+    margin-left: 150px;
+  } 
+  .under{
+    height: 6px;
+    width: 220px;
+    margin-left: 150px;
+  }
+  
+  .parag{
+    font-size: 21px;
+    margin-top: 32px;
+    margin-left: 40px;
+  }
+  .para{
+    font-size: 21px;
+    margin-left: 40px;
+  }
+  .paragr{
+    font-size: 21px;
+    margin-left: 40px;
+  }
+  .highlight{
+    font-size: 21px;
+  }
+  hr{
+    margin-top: 38px;
+    width: 450px;
+    margin-left: 30px;
+  }
+  .right{
+    width: 100%;
+  }
+  .right .first, .second{
+    width: 75%;
+    height: 260px;
+    margin: 18px 0 20px 60px;
+  }
+} 
+
+@media  screen and (max-width: 490px ) {
+  .main{
+    flex-direction: column;
+  }
+  .left{
+    width: 100%;
+    margin-top: 0px;
+  }
+  .letter{
+    font-size: 32px;
+    margin-left: 95px;
+  } 
+  span{
+    font-size: 85px;
+  }
+  .under{
+    height: 5px;
+    width: 180px;
+    margin-left: 95px;
+  }
+  
+  .parag{
+    font-size: 14px;
+    margin-top: 25px;
+    margin-left: 52px;
+  }
+  .para{
+    font-size: 14px;
+    margin-left: 52px;
+  }
+  .paragr{
+    font-size: 14px;
+    margin-left: 52px;
+    margin-top: 30px;
+  }
+  .highlight{
+    font-size: 14px;
+  }
+  hr{
+    margin-top: 30px;
+    width: 300px;
+    margin-left: 43px;
+  }
+  .right{
+    width: 100%;
+  }
+  .right .first, .second{
+    width: 75%;
+    height: 200px;
+    margin: 18px 0 20px 52px;
+  }
+} 

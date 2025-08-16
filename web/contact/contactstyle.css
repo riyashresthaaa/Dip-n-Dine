@@ -1,0 +1,554 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=Poppins:wght@300;400;500&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  .main{
+    height: auto;
+    display: flex;
+    flex-direction: row;
+  }
+  /* left side */
+  .left{
+    width:600px;
+    height: auto;
+  }
+
+.hed1{
+  font-size: 32px;
+  font-weight: 500;
+  color: #D0A674;
+  justify-content: center;
+  display: flex;
+  margin-top: 30px;
+ }
+
+.hed1 img{
+  width:45px;
+  height: 44px;
+  margin-right: 55px;
+}
+.hed2{
+  font-size: 32px;
+  font-weight: 500;
+  color: #D0A674;
+  justify-content: center;
+  display: flex; 
+  margin-top: 70px;
+  }
+
+  .hed2 img{
+    width:43px;
+    height: 51px;
+    margin-right: 35px;
+  }
+
+.hed3{
+  font-size: 32px;
+  font-weight: 500;
+  color: #D0A674;
+  justify-content: center;
+  display: flex;
+  margin-top: 30px;
+  }
+
+  .hed3 img{
+    width:41px;
+    height: 41px;
+    margin-right: 30px;
+  }
+
+  p{
+    font-size: 24px;
+    font-weight: 400;
+    margin: 10px 0 20px 0;
+    justify-content: center;
+    display:flex
+    }
+
+  /* medium part */
+  .med{
+    display: flex;
+    border-left: 4px solid #D0A674;
+    height: 539px;
+    margin: 76px 0 20px 0;
+  }
+
+
+/* right form part */
+.right{
+  width:800px;
+  height: auto;
+}
+
+h2{
+  color:#D0A674;
+  font-size: 32px;
+  font-weight: 700;
+  padding-top: 15px;
+}
+.right .contact-form{
+  width: 636px;
+  height: 552px;
+  padding: 40px;
+  background-color: #33393B;
+  margin-top: 35px;
+  margin-left: 90px;
+}
+
+.input-box{
+  width: 100%;
+  margin-top: 10px;
+}
+.input-box input,
+.input-box textarea
+{
+  width: 100%;
+  padding: 5px 0px;
+  font-size: 20px;
+  margin: 25px 0px;
+  border: none;
+  background-color: #33393B;
+  border-bottom: 4px solid #fff;
+  outline: none;
+  resize: none;
+  color: white;
+}
+
+.input-box span{
+  left: 0;
+  padding: 5px 0;
+  font-size: 16px;
+  margin: 30px 0;
+  pointer-events: none;
+  transition: 0.5s;
+  color: #fff;
+}
+
+.input-box input:focus ~ span,
+.input-box input:valid ~ span,
+.input-box textarea:focus ~ span,
+.input-box textarea:valid ~ span{
+  color: #D0A674;
+  font-size: 12px;
+  transform: translateY(-20px);
+}
+
+.input-box1 button {
+  height: 59px;
+  width: 159px;
+  background-color: #33393B;
+  position:absolute;
+  left: 1160px;
+  top: 725px;
+}
+
+.submit{
+  font-size: 32px;
+  font-weight: bold;
+  color: #D0A674;
+}
+
+@media  screen and (max-width: 1290px) {
+  .main{
+    height: auto;
+  }
+  .left{
+    width: 480px
+  }
+  .hed1{
+    font-size: 26px; 
+    margin-top: 28px;
+  }
+  .hed1 img{
+    width: 34px;
+    height: 38px
+  }
+  .hed2{
+    font-size: 26px;
+    margin-top: 60px;
+    }
+    .hed2 img{
+      width: 35px;
+      height: 42px
+    }
+  .hed3{
+    font-size: 26px;
+    margin-top: 70px;
+    }
+    .hed3 img{
+      width: 36px;
+      height: 36px
+    }
+    p{
+      font-size: 15px;
+      margin-top: 10px;
+    }
+    h2{
+      font-size: 28px;
+      padding-top: 12px;
+    }
+    .med{
+      height: 540px;
+      margin-top: 65px;
+    }
+  
+    .right .contact-form{
+      width: 500px;
+      height: 450px;
+      padding: 20px;
+      background-color: #33393B;
+      margin-top: 35px;
+      margin-left: 30px;
+    }
+    .input-box{
+      width: 95%;
+      margin-top: 10px;
+    }
+    .input-box input,
+    .input-box textarea {
+        width: 95%;
+        padding: 5px 0px;
+        font-size: 16px;
+        margin: 25px 0px;
+        border: none;
+        border-bottom: 3px solid #fff;
+
+      }
+      .input-box span{
+        padding: 4px 0;
+        font-size: 14px;
+        margin: 25px 0;
+        pointer-events: none;
+        transition: 0.5s;
+        color: #fff;
+      }
+      .input-box1 button {
+        height: 50px;
+        width: 140px;
+        background-color: #33393B;
+        left: 875px;
+        top: 630px;
+      }
+      .submit{
+        font-size: 26px;
+      }
+      @media screen and (max-width: 1100px)
+      {
+        .input-box1 button {
+          left: 800px;
+          top: 620px;
+        }
+      }
+      @media screen and (max-width: 980px)
+      {
+        .input-box1 button {
+          left: 755px;
+          top: 615px;
+        }
+      }
+}
+
+@media  screen and (max-width: 880px) {
+  .main{
+    height: auto;
+  }
+  .left{
+    width: 450px
+  }
+  .hed1{
+    font-size: 20px; 
+    margin-top: 28px;
+    margin-right: 60px;
+  }
+  .hed1 img{
+    width: 24px;
+    height: 28px
+  }
+  .hed2{
+    font-size: 20px;
+    margin-top: 50px;
+    margin-right: 60px;
+    }
+    .hed2 img{
+      width: 25px;
+      height: 32px
+    }
+  .hed3{
+    font-size: 20px;
+    margin-top: 50px;
+    }
+    .hed3 img{
+      width: 26px;
+      height: 26px
+    }
+    p{
+      font-size: 12px;
+      margin-top: 10px;
+    }
+    .bott{
+        margin-bottom: 30px;
+    }
+    h2{
+      font-size: 22px;
+      padding-top: 8px;
+    }
+    .med{
+      height: 420px;
+      margin-top: 35px;
+    }
+  
+    .right .contact-form{
+      width: 350px;
+      height: 400px;
+      padding: 15px;
+      background-color: #33393B;
+      margin-top: 35px;
+      margin-left: 30px;
+    }
+    .input-box{
+      width: 90%;
+      margin-top: 10px;
+    }
+    .input-box input,
+    .input-box textarea {
+        width: 100%;
+        padding: 5px 0px;
+        font-size: 12px;
+        margin: 20px 0px;
+        border: none;
+        border-bottom: 3px solid #fff;
+
+      }
+      .input-box span{
+        padding: 4px 0;
+        font-size: 14px;
+        margin: 15px 0;
+      }
+      .input-box1 button {
+        height: 40px;
+        width: 110px;
+        left: 580px;
+        top: 525px;
+      }
+      .submit{
+        font-size: 20px;
+      }
+}
+
+@media screen and (max-width: 790px){
+    .bott{
+        margin-bottom: 50px;
+    }
+    .input-box1 button {
+        left: 545px;
+        top: 517px;
+      }
+}
+
+@media  screen and (max-width: 680px) {
+  .main{
+    flex-direction: column;
+      height: auto;
+  }
+  .left{
+    width: 100%;
+    height: 600px;
+  }
+  .hed1{
+    font-size: 30px; 
+    margin-top: 28px;
+  }
+  .hed1 img{
+    width: 34px;
+    height: 38px
+  }
+  .hed2{
+    font-size: 30px;
+    margin-top: 50px;
+    }
+    .hed2 img{
+      width: 32px;
+      height: 38px
+    }
+  .hed3{
+    font-size: 30px;
+    margin-top: 50px;
+    }
+    .hed3 img{
+      width: 29px;
+      height: 29px
+    }
+    p{
+      font-size: 16px;
+      margin-top: 10px;
+    }
+    h2{
+      font-size: 22px;
+      padding-top: 8px;
+    }
+    .med{
+      height: 420px;
+      margin-top: 35px;
+      display: none;
+    }
+  
+    .right .contact-form{
+      width: 460px;
+      height: 425px;
+      padding: 15px;
+      background-color: #33393B;
+      margin: 25px 0 110px 50px;
+    }
+    .input-box{
+      width: 90%;
+      margin-top: 10px;
+    }
+    .input-box input,
+    .input-box textarea {
+        width: 100%;
+        padding: 5px 0px;
+        font-size: 12px;
+        margin: 25px 0px;
+        border: none;
+        border-bottom: 3px solid #fff;
+
+      }
+      .input-box span{
+        padding: 4px 0;
+        font-size: 14px;
+        margin: 15px 0;
+      }
+      .input-box1 button {
+        height: 40px;
+        width: 110px;
+        left: 400px;
+        top: 1125px;
+      }
+      .submit{
+        font-size: 20px;
+      }
+}
+
+@media  screen and (max-width: 530px) {
+  .main{
+    flex-direction: column;
+    height: auto;
+  }
+    .med{
+      display: none;
+    }
+  
+    .right .contact-form{
+      width: 450px;
+      height: 425px;
+      margin-left: 30px;
+    }
+    .input-box input,
+    .input-box textarea {
+        margin: 15px 0px;
+
+
+      }
+      .input-box span{
+        padding: 4px 0;
+        font-size: 14px;
+        margin: 15px 0;
+      }
+      .input-box1 button {
+        height: 40px;
+        width: 110px;
+        left: 370px;
+        top: 1135px;
+      }
+      .submit{
+        font-size: 20px;
+      }
+}
+@media  screen and (max-width: 490px) {
+  .main{
+    flex-direction: column;
+    height: auto;
+  }
+  .left{
+    width: 100%;
+    height: 540px;
+  }
+  .hed1{
+    font-size: 26px; 
+    margin-top: 28px;
+  }
+  .hed1 img{
+    width: 32px;
+    height: 36px
+  }
+  .hed2{
+    font-size: 26px;
+    margin-top: 40px;
+    }
+    .hed2 img{
+      width: 30px;
+      height: 36px
+    }
+  .hed3{
+    font-size: 26px;
+    margin-top: 40px;
+    }
+    .hed3 img{
+      width: 26px;
+      height: 26px
+    }
+    p{
+      font-size: 15px;
+      margin-top: 10px;
+    }
+    h2{
+      font-size: 22px;
+      padding-top: 8px;
+    }
+    .med{
+      height: 420px;
+      margin-top: 35px;
+      display: none;
+    }
+  
+    .right .contact-form{
+      width: 292px;
+      height: 373px;
+      margin-top: 25px;
+      margin-left: 50px;
+    }
+    .input-box input,
+    .input-box textarea {
+        width: 100%;
+        padding: 4px 0px;
+        font-size: 12px;
+        margin: 18px 0px;
+        border: none;
+        border-bottom: 2px solid #fff;
+
+      }
+      .input-box span{
+        padding: 4px 0;
+        font-size: 13px;
+        margin: 15px 0;
+      }
+      .input-box1 button {
+        height: 40px;
+        width: 110px;
+        left: 230px;
+        top: 1015px;
+      }
+      .submit{
+        font-size: 20px;
+      }
+}
+
+@media screen and (max-width: 395px) {
+    .input-box1 button {
+        left: 230px;
+        top: 1015px;
+    }
+}

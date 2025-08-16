@@ -1,0 +1,51 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=Poppins:wght@300;400;500&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 10px;
+}
+
+main{
+  height:auto;
+}
+
+.section1{
+   width: 100%;
+   margin-bottom: 20px;
+}
+
+.ref{
+    font-size: 6.4rem;
+    font-weight: 700;
+    margin-top: 6.1rem;
+    text-align: center;
+}
+.section{
+  font-size: 2.4rem;
+  font-weight: 500;
+  margin-top: 3rem;
+  margin-left: 10.3rem; 
+  flex-direction: row;
+  color: black;
+} 
+
+
+@media  screen and (max-width: 1000px) {
+  html{
+    font-size: 8px;
+  }
+}
+@media  screen and (max-width: 800px) {
+  html{
+    font-size: 7px;
+  }
+}
+@media  screen and (max-width: 440px) {
+  html{
+    font-size: 6px;
+  }
+}

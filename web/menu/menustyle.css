@@ -1,0 +1,341 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=Poppins:wght@300;400;500&display=swap');
+html {
+  font-size: 10px;
+}
+
+/* heading part */
+h1 {
+    font-size: 9.6rem;
+    margin-bottom: 1.5rem;
+    margin-top: 6rem;
+}
+
+p {
+    margin: 2rem;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+    font-size: 4.8rem;
+}
+
+h1, p {
+    text-align: center;
+}
+
+img {
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0;
+    display: flex;
+}
+
+/* table part */
+table {
+    border: 0.5rem solid #D0A674;
+    width: 108rem;
+    text-align: center;
+    height: 50rem;
+    margin: 5rem 0 10rem 16rem;
+}
+
+tr, th {
+    border-bottom: 0.5rem solid #D0A674;
+    width: 100%;
+}
+
+/* for every first elementin table row */
+.topsi {
+    padding-top: 5.2rem;
+}
+
+/* table header */
+th {
+    font-size: 4.8rem;
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+}
+
+/* for every last element in table row */
+.bottoms {
+    padding-bottom: 5.2rem;
+}
+
+/* for table data */
+td {
+    font-size: 3.6rem;
+    padding: 1.5rem;
+    text-align: left;
+    padding-left: 15.5rem;
+}
+
+/* for last table element */
+.topsi .ita {
+    font-style: italic;
+    font-size: 3rem;
+    text-align: center;
+    right: 0;
+}
+
+.lastimg {
+    justify-content: center;
+    display: flex;
+}
+
+@media screen and (max-width: 1280px) {
+    h1 {
+        font-size: 8.8rem;
+    }
+
+    p {
+        font-size: 3.8rem;
+    }
+
+    table {
+        width: 85%;
+        text-align: center;
+        height: 49rem;
+        margin-left: 8rem; 
+    }
+
+    tr, th {
+        width: 95%;
+    }
+
+    th {
+        font-size: 4rem;
+    }
+
+    td {
+        font-size: 2.5rem;
+    }
+}
+
+@media screen and (max-width: 1140px) {
+    h1 {
+        font-size: 8rem;
+        margin-top: 4rem;
+        margin-bottom: 2rem;
+    }
+
+    p {
+        font-size: 3rem;
+        margin: 2rem 0 1.8rem 0;
+    }
+
+    img {
+        width: 10rem;
+        height: 9rem;
+    }
+
+    table {
+        margin-left: 10rem; 
+        text-align: center;
+        height: 48rem;
+    }
+
+    tr, th {
+        width: 90%;
+    }
+
+    th {
+        font-size: 3.8rem;
+    }
+
+    td {
+        font-size: 2.4rem;
+    }
+
+    .topsi .ita {
+        font-size: 1.8rem;
+    }
+
+    .lastimg {
+        width: 90%;
+        height: 90%;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    h1 {
+        font-size: 7rem;
+    }
+
+    p {
+        font-size: 2.3rem;
+    }
+
+    img {
+        width: 9rem;
+        height: 8rem;
+    }
+
+    table {
+        text-align: center;
+        height: 43rem;
+        align-items: center;
+        margin-left: 6rem; 
+    }
+
+    tr, th {
+        width: 65%;
+    }
+
+    th {
+        font-size: 3.5rem;
+    }
+
+    td {
+        font-size: 2.7rem;
+    }
+
+    .topsi .ita {
+        font-size: 1.8rem;
+    }
+
+    .lastimg {
+        width: 80%;
+        height: 80%;
+    }
+}
+
+@media screen and (max-width: 830px) {
+    h1 {
+        font-size: 5rem;
+        margin-top: 3rem;
+        margin-bottom: 1rem;
+    }
+
+    p {
+        font-size: 2rem;
+        margin: 1.5rem 0 1.4rem 0;
+    }
+
+    img {
+        width: 8rem;
+        height: 7rem;
+    }
+
+    table {
+        text-align: center;
+        height: 36rem;
+    }
+
+    tr, th {
+        width: 55%;
+    }
+
+    th {
+        font-size: 2.3rem;
+    }
+
+    td {
+        font-size: 2.6rem;
+    }
+
+    .topsi .ita {
+        font-size: 1.4rem;
+    }
+
+    .lastimg {
+        width: 70%;
+        height: 70%;
+    }
+}
+
+@media screen and (max-width: 550px) {
+    h1 {
+        font-size: 3.2rem;
+        margin-top: 2rem;
+        margin-bottom: 0.5rem;
+    }
+
+    p {
+        font-size: 1.7rem;
+        margin: 1rem 0 0.8rem 0;
+    }
+
+    img {
+        width: 5rem;
+        height: 4.3rem;
+    }
+
+    table {
+        text-align: center;
+        height: 29rem;
+        margin: 4rem 5.5rem ;
+    }
+
+    tr, th {
+        width: 40%;
+    }
+
+    th {
+        font-size: 1.6rem;
+    }
+
+    td {
+        font-size: 2.3rem;
+    }
+
+    .topsi .ita {
+        font-size: 1.2rem;
+    }
+
+    .lastimg {
+        width: 60%;
+        height: 60%;
+    }
+}
+
+@media screen and (max-width: 440px) {
+    h1 {
+        font-size: 5rem;
+        margin-top: 3rem;
+        margin-bottom: 0.8rem;
+    }
+
+    p {
+        font-size: 2rem;
+        margin: 1.2rem 0 1rem 0;
+    }
+    .topsi {
+      padding-top: 1.5rem;
+  }
+    img {
+        width: 4rem;
+        height: 4.2rem;
+    }
+
+    table {
+      
+        text-align: center;
+        height: 25.1rem;
+        margin: 3rem 4.2rem ;
+    }
+    #beverage {
+      width: 75rem;
+    }
+    tr, th {
+        width: 40%;
+    }
+
+    th {
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+      font-size: 2.1rem;
+    }
+
+    td {
+        font-size: 2.1rem;
+    }
+
+    .topsi .ita {
+        font-size: 0.9rem;
+    }
+
+    .lastimg {
+        width: 60%;
+        height: 60%;
+    }
+}
